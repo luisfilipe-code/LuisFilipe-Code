@@ -1,26 +1,67 @@
-# Luis Filipe — Portfólio
+# Luis Filipe | Portfólio
 
-Portfólio pessoal de desenvolvimento web, com quatro projetos, apresentação profissional e currículo para download. Site estático em HTML, CSS e JavaScript, sem dependências de execução.
+Portfólio pessoal voltado à apresentação de projetos, competências técnicas e trajetória profissional na área de Tecnologia da Informação.
 
-## Executar localmente
+O projeto combina desenvolvimento web, design interativo e computação gráfica em uma interface responsiva, construída sem dependências externas de execução.
 
-Abra `index.html` no navegador ou, com Node.js instalado, execute `npx serve .` na pasta do projeto.
+**Website:** https://luisfilipe-code.github.io/
 
-## Estrutura
+## Tecnologias
 
-- `index.html`: conteúdo, navegação e links dos projetos.
-- `style.css`: identidade visual, composição dos projetos e responsividade.
-- `script.js`: animação generativa em Canvas 2D.
-- `curriculo.pdf`: currículo disponibilizado para download.
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Canvas API
+- Git e GitHub
+- GitHub Pages
 
-## Animação
+## Implementação
 
-A escultura é composta por 42 curvas, com 160 segmentos por curva. Funções trigonométricas definem as coordenadas; o tempo e a posição suavizada do ponteiro alteram a composição. `requestAnimationFrame` coordena a renderização. A animação pausa fora da área visível e quando a aba está oculta, e respeita a preferência por movimento reduzido.
+- Estrutura HTML semântica.
+- Layout responsivo com CSS Grid e Flexbox.
+- Animação generativa utilizando Canvas 2D e funções trigonométricas.
+- Renderização coordenada por requestAnimationFrame.
+- Interação gráfica baseada na posição do ponteiro.
+- Controle de renderização com IntersectionObserver e Page Visibility API.
+- Suporte à preferência de movimento reduzido.
+- Disponibilização do currículo em PDF.
 
-## Publicação
+## Projetos apresentados
 
-Envie os arquivos para a raiz do repositório `luisfilipe-code.github.io`. Em Settings > Pages, selecione a branch main e a pasta / (root).
+| Projeto | Tecnologias | Descrição |
+| --- | --- | --- |
+| Termo Infinito | React, JavaScript | Jogo de palavras com partidas ilimitadas. |
+| Pokémon ENG | JavaScript, Node.js, API | Plataforma gamificada de Engenharia de Requisitos. |
+| Duo-Denio | HTML, CSS, JavaScript | Plataforma interativa de aprendizado de Banco de Dados. |
+| Polpa de Fruta | HTML, CSS, JavaScript | Sistema de gestão de estoque e validade com metodologia FEFO. |
 
-As artes dos projetos são ilustrações em CSS, não capturas das aplicações. Os links antigos do GitHub Pages devem ser confirmados após a alteração do username. Revise os dados pessoais do currículo antes de publicar.
+## Estrutura do projeto
 
-O portfólio foi desenvolvido com apoio de IA; a manutenção e a revisão do código fazem parte do processo de aprendizado.
+    .
+    ├── index.html
+    ├── style.css
+    ├── script.js
+    ├── curriculo.pdf
+    └── README.md
+
+## Desenvolvimento
+
+O projeto utiliza tecnologias nativas da web, priorizando uma arquitetura simples, organização do código e facilidade de manutenção.
+
+A implementação foi desenvolvida com apoio de ferramentas de inteligência artificial e refatorada para melhorar a legibilidade e a separação de responsabilidades.
+
+## Sobre mim
+
+Estudante de Engenharia de Software na UniCesumar, com interesse em desenvolvimento de software, automação e análise de dados.
+
+Minha trajetória profissional inclui experiência em controle de qualidade, análise de dados técnicos e atividades laboratoriais, complementada por formação autodidata em programação e desenvolvimento de projetos pessoais.
+
+## Contato
+
+- GitHub: [luisfilipe-code](https://github.com/luisfilipe-code)
+- LinkedIn: [Luis Filipe](https://www.linkedin.com/in/luis-filipe-915ab2427/)
+- E-mail: luisfilipes.dev@gmail.com
+
+---
+
+Luis Filipe Borba Silva — 2026.
