@@ -4,7 +4,7 @@ Portfólio pessoal voltado à apresentação de projetos, competências técnica
 
 O projeto combina desenvolvimento web, design interativo e computação gráfica em uma interface responsiva, construída sem dependências externas de execução.
 
-**Website:** https://luisfilipe-code.github.io/
+**Website:** https://luisfilipe-code.github.io/LuisFilipe-Code
 
 ## Tecnologias
 
